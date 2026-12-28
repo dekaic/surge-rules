@@ -31,7 +31,6 @@ PROCESS-NAME,cowork-svc.exe
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
 DOMAIN,servd-anthropic-website.b-cdn.net
@@ -48,7 +47,6 @@ DOMAIN-SUFFIX,lcicat.org
 DOMAIN-SUFFIX,lcicollections.org
 DOMAIN-SUFFIX,mcpservertest.online
 DOMAIN-SUFFIX,muthos.com
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-KEYWORD,sentry
@@ -118,6 +116,7 @@ DOMAIN,unpkg.com
 # Exclude upstream: DOMAIN-KEYWORD,datadog
 # Exclude upstream: DOMAIN-SUFFIX,datadoghq.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
 
 # Network - official inbound Claude API and Console destinations
 # https://platform.claude.com/docs/en/api/ip-addresses
